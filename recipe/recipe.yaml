@@ -1,6 +1,6 @@
 context:
   name: rhppandas
-  version: "0.5.0"
+  version: "0.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 5cf19e1682b576b34395b54e48da958e1d1844abd2ceac2be6bf637d888659ee
+  sha256: b2938057bcf1af186da8beecb710f074fa6f1d423dac34325fcd825084e24d7a
 
 build:
   noarch: python
